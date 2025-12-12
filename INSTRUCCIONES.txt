@@ -1,0 +1,117 @@
+🎂 INSTRUCCIONES RÁPIDAS - ÁLBUM DE CUMPLEAÑOS
+
+═══════════════════════════════════════════════════════════════
+
+📍 PASO 1: AGREGAR TUS FOTOS
+─────────────────────────────
+1. Abre la carpeta: assets → img
+2. Coloca aquí 6 fotos (jpg, png o webp)
+3. Renómbra como: foto1, foto2, foto3, foto4, foto5, foto6
+   (Ej: foto1.jpg, foto2.png, etc.)
+
+✅ LISTO! Las fotos aparecerán automáticamente en el álbum.
+
+
+📍 PASO 2: AGREGAR MÚSICA (Opcional pero recomendado)
+─────────────────────────────────────────────────────
+1. Abre la carpeta: assets → music
+2. Coloca un archivo MP3 llamado: musica.mp3
+3. ¡Listo! La música se reproducirá cuando abras el álbum
+
+
+📍 PASO 3: PERSONALIZAR TEXTOS (Opcional)
+──────────────────────────────────────────
+Para cambiar los mensajes:
+1. Abre index.html con un editor de texto (Notepad, VS Code, etc.)
+2. Busca el texto que quieres cambiar
+3. Cambia los mensajes por los tuyos
+4. Guarda el archivo
+
+
+📍 PASO 4: ABRIR EL ÁLBUM
+────────────────────────
+1. Simplemente haz DOBLE CLIC en el archivo: index.html
+2. ¡Listo! Se abrirá en tu navegador
+
+
+═══════════════════════════════════════════════════════════════
+
+🎨 CARACTERÍSTICAS PRINCIPALES:
+
+✨ Diseño profesional y elegante
+✨ Animaciones suaves y refinadas
+✨ Funciona en móvil, tablet y computadora
+✨ Música de fondo automática
+✨ Haz clic en fotos para verlas en grande
+✨ Botón para imprimir
+✨ Botón para compartir
+✨ Línea de tiempo con tu historia
+✨ Secciones de recuerdos personalizados
+
+
+═══════════════════════════════════════════════════════════════
+
+❓ PREGUNTAS FRECUENTES:
+
+P: ¿Las fotos no se ven?
+R: Verifica que:
+   - Estén en la carpeta: assets/img
+   - Se llamen: foto1.jpg, foto2.jpg, etc. (exactamente)
+   - Aparecerá un placeholder bonito si no existen
+
+P: ¿La música no suena?
+R: 
+   - Haz clic en el botón 🎵 en la esquina inferior derecha
+   - O haz clic en cualquier parte del álbum
+   - Algunos navegadores bloquean el audio automático
+
+P: ¿Puedo agregar más fotos?
+R: ¡Sí! Duplica una tarjeta de foto en el HTML y cambia la ruta.
+   Pregunta si necesitas ayuda.
+
+P: ¿Cómo comparto el álbum?
+R: 
+   - Opción 1: Envía la carpeta completa por email (comprimida)
+   - Opción 2: Copia el archivo index.html a un USB
+   - Opción 3: Usa el botón "Compartir" en el álbum
+
+
+═══════════════════════════════════════════════════════════════
+
+💡 TIPS PARA QUE SE VEA HERMOSO:
+
+1. Elige fotos de buena calidad y bien iluminadas
+2. Mezcla fotos recientes con fotos antiguas
+3. Elige una música relajante que le encante a tu abuela
+4. Personaliza los mensajes de amor en el álbum
+5. Abre el álbum en el teléfono para ver cómo se ve
+
+
+═══════════════════════════════════════════════════════════════
+
+📁 ESTRUCTURA DE CARPETAS:
+
+CumpleAbuela/
+  ├── index.html ← Abre esto para ver el álbum
+  ├── README.md ← Instrucciones completas
+  ├── INSTRUCCIONES.txt ← Este archivo
+  └── assets/
+      ├── css/styles.css ← Estilos (no tocar a menos que sepas)
+      ├── js/script.js ← Funcionalidad (no tocar)
+      ├── img/ ← Aquí van TUS FOTOS
+      │   ├── foto1.jpg
+      │   ├── foto2.jpg
+      │   └── ...
+      └── music/ ← Aquí va TU MÚSICA
+          └── musica.mp3
+
+
+═══════════════════════════════════════════════════════════════
+
+¡LISTO! Ahora solo necesitas:
+✅ Agregar tus fotos
+✅ Agregar la música (opcional)
+✅ Abrir index.html
+✅ ¡Sorprende a tu abuela! 🎂❤️
+
+═══════════════════════════════════════════════════════════════
